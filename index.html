@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="so">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<meta name="description" content="Soo dejiso CV Maker Soomaali, samee CV qurux badan oo xirfad leh.">
+<title>CV Maker Soomaali — Soo dejiso</title>
+<style>
+:root{--bg:#0b1220;--panel:#121e31;--muted:#a9b7ca;--white:#f7f9fc;--blue:#4388ff;--green:#20c875}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(circle at 80% 5%,#19345b 0,transparent 34%),var(--bg);color:var(--white);line-height:1.6}
+.wrap{width:min(100% - 32px,980px);margin:auto}.top{padding:22px 0;display:flex;align-items:center;gap:12px}.top img{width:42px;height:42px;border-radius:12px}.brand{font-weight:800;letter-spacing:.2px}.hero{padding:54px 0 42px;display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center}.tag{display:inline-block;padding:6px 12px;border:1px solid #365276;border-radius:99px;color:#bcd5ff;font-size:13px}.hero h1{font-size:clamp(36px,6vw,58px);line-height:1.08;margin:18px 0}.hero p{color:var(--muted);font-size:17px;max-width:590px}.appbox,.card{background:linear-gradient(160deg,#17263d,#101a2b);border:1px solid #2a3c56;border-radius:24px;padding:26px;box-shadow:0 18px 55px #0005}.appbox{text-align:center}.appbox img{width:112px;height:112px;border-radius:25px;box-shadow:0 12px 32px #0006}.appbox h2{margin:14px 0 2px}.small{color:var(--muted);font-size:13px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;border:0;border-radius:13px;padding:14px 20px;font-weight:800;font-size:15px;cursor:pointer}.primary{background:var(--blue);color:white;margin-top:16px;width:100%}.wa{background:var(--green);color:#062417;width:100%;margin-top:12px}.section{padding:28px 0}.section h2{font-size:27px;margin:0 0 14px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.feature{background:#111d2e;border:1px solid #273951;border-radius:18px;padding:18px}.feature b{display:block;margin-bottom:6px}.feature p{margin:0;color:var(--muted);font-size:14px}.feedback{display:grid;gap:12px}.feedback input,.feedback select,.feedback textarea{width:100%;padding:13px 14px;border:1px solid #344962;background:#0c1727;color:white;border-radius:11px;font:inherit}.feedback textarea{min-height:120px;resize:vertical}.feedback label{font-size:14px;color:#d5deea}.foot{padding:28px 0 40px;color:#8293aa;text-align:center;font-size:13px}
+@media(max-width:700px){.hero{grid-template-columns:1fr;padding-top:32px}.grid{grid-template-columns:1fr}.appbox{max-width:430px;margin:auto;width:100%}}
+</style>
+</head>
+<body>
+<header class="wrap top">
+  <img src="app-icon.png" alt="Astaanta CV Maker Soomaali">
+  <div class="brand">CV MAKER SOOMAALI</div>
+</header>
+<main class="wrap">
+<section class="hero">
+  <div>
+    <span class="tag">📱 Android App</span>
+    <h1>Samee CV qurux badan, si fudud.</h1>
+    <p>CV Maker Soomaali wuxuu kaa caawinayaa inaad diyaariso CV nadiif ah oo xirfad leh. Soo dejiso app-ka oo ku bilow taleefankaaga Android.</p>
+    <a class="btn primary" href="CV-MAKER-SOM-v1.1.apk" download>⬇ Soo dejiso APK-ga</a>
+    <p class="small">Nooca 1.1 · Android · Bilaash</p>
+  </div>
+  <aside class="appbox">
+    <img src="app-icon.png" alt="CV Maker Soomaali app icon">
+    <h2>CV Maker Soomaali</h2>
+    <div class="small">Nooca 1.1</div>
+    <a class="btn primary" href="CV-MAKER-SOM-v1.1.apk" download>Download APK</a>
+  </aside>
+</section>
+
+<section class="section">
+  <h2>Maxaad ka helaysaa?</h2>
+  <div class="grid">
+    <div class="feature"><b>📝 CV diyaarso</b><p>Ku diyaari xogtaada CV si habaysan.</p></div>
+    <div class="feature"><b>📲 Si fudud u isticmaal</b><p>App loogu talagalay isticmaalka Android.</p></div>
+    <div class="feature"><b>💬 Aragti nala wadaag</b><p>Nala socodsii talooyinkaaga iyo ciladaha aad aragto.</p></div>
+  </div>
+</section>
+
+<section class="section card" id="feedback">
+  <h2>Aragtidaada noo soo dir</h2>
+  <p class="small">Buuxi foomkan. WhatsApp ayaa kuu furmaya iyadoo fariintaada diyaar tahay; adigaa riixaya Send.</p>
+  <form class="feedback" id="feedbackForm">
+    <label>Magacaaga</label>
+    <input id="name" placeholder="Magacaaga (ikhtiyaari)">
+    <label>Nooca fariinta</label>
+    <select id="kind">
+      <option>Aragti / Talo</option><option>Cilad ayaan helay</option><option>Codsi feature cusub</option><option>Su'aal</option>
+    </select>
+    <label>Fariintaada</label>
+    <textarea id="message" placeholder="Halkan ku qor aragtidaada..." required></textarea>
+    <button class="btn wa" type="submit">💬 WhatsApp ugu dir</button>
+  </form>
+</section>
+
+<section class="section">
+  <h2>Nala soo xiriir</h2>
+  <p style="color:var(--muted)">Su'aal ama caawimaad ma u baahan tahay? Nagala soo xiriir WhatsApp.</p>
+  <a class="btn wa" href="https://wa.me/252687632096?text=Asc%2C%20waxaan%20rabaa%20inaan%20wax%20ka%20weydiiyo%20CV%20Maker%20Soomaali." target="_blank" rel="noopener">💬 La xiriir WhatsApp</a>
+</section>
+</main>
+<footer class="wrap foot">© <span id="year"></span> CV Maker Soomaali. Xuquuqdu way dhowran tahay.</footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('feedbackForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const name=document.getElementById('name').value.trim()||'Magac lama sheegin';
+ const kind=document.getElementById('kind').value;
+ const msg=document.getElementById('message').value.trim();
+ const body=`Aragti ku saabsan CV Maker Soomaali%0A%0AMagac: ${encodeURIComponent(name)}%0ANooca: ${encodeURIComponent(kind)}%0AFariin: ${encodeURIComponent(msg)}`;
+ window.open('https://wa.me/252687632096?text='+body,'_blank','noopener');
+});
+</script>
+</body>
+</html>
